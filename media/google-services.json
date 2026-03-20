@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "55454123462",
+    "firebase_url": "https://senci-skin-default-rtdb.firebaseio.com",
+    "project_id": "senci-skin",
+    "storage_bucket": "senci-skin.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:55454123462:android:6c3797ea78b4964e8a5ec7",
+        "android_client_info": {
+          "package_name": "senciskin.ezs"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBT9YwjxW7f34x-L2CehM5c_FwHObNVuyM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
